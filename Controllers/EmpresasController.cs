@@ -11,7 +11,6 @@ using MVC_NDD.Models;
 
 namespace MVC_NDD.Controllers
 {
-    [Authorize(Roles = "Admin")]
     public class EmpresasController : Controller
     {
         private readonly ApplicationDbContext _context;
