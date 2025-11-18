@@ -1,0 +1,42 @@
+﻿@model MVC_NDD.Models.Empresa
+
+@{
+    ViewData["Title"] = "Detalhes";
+}
+
+<h1>Detalhes</h1>
+
+<div>
+    <h4>Empresa</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.RazaoSocial)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.RazaoSocial)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.CNPJ)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.CNPJ)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.ISS)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.ISS)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.RamoAtuacao)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.RamoAtuacao)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Id">Editar</a> |
+    <a asp-action="Index">Voltar para a Lista</a>
+</div>

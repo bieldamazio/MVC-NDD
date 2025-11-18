@@ -1,0 +1,61 @@
+﻿@model MVC_NDD.Models.DocumentoTemporario
+
+@{
+    ViewData["Title"] = "Editar";
+}
+
+<h1>Editar</h1>
+
+<h4>Documento Temporário</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+            <div class="form-group">
+                <label asp-for="DataCriacao" class="control-label">Data de Criação</label>
+                <input asp-for="DataCriacao" class="form-control" />
+                <span asp-validation-for="DataCriacao" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DataUpload" class="control-label">Data de Upload</label>
+                <input asp-for="DataUpload" class="form-control" />
+                <span asp-validation-for="DataUpload" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NomeArquivo" class="control-label">Nome do Arquivo</label>
+                <input asp-for="NomeArquivo" class="form-control" />
+                <span asp-validation-for="NomeArquivo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CaminhoArquivo" class="control-label">Caminho do Arquivo</label>
+                <input asp-for="CaminhoArquivo" class="form-control" />
+                <span asp-validation-for="CaminhoArquivo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Tipo" class="control-label">Tipo</label>
+                <input asp-for="Tipo" class="form-control" />
+                <span asp-validation-for="Tipo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Responsavel" class="control-label">Responsável</label>
+                <input asp-for="Responsavel" class="form-control" />
+                <span asp-validation-for="Responsavel" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Salvar" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Voltar para a Lista</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
